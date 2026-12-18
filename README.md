@@ -1,75 +1,77 @@
-# secure-scan-case-study
-SecureScan is a lightweight cybersecurity tool designed for small-to-medium businesses (SMBs) to scan for system vulnerabilities and monitor basic system health. It helps organizations identify security risks, receive real-time alerts, and maintain infrastructure visibility—all without the need for a dedicated security team.
-#   Lightweight Vulnerability Scanner for SMBs
+# SecureScan
+## Lightweight Vulnerability Management Platform for SMBs
 
-##  Description
+SecureScan is a conceptual cybersecurity product
+designed to help small and medium-sized businesses
+detect, assess, prioritise and track security
+vulnerabilities through a centralised platform.
 
-    SecureScan is a lightweight, conceptual cybersecurity product tailored for small-to-medium businesses (SMBs), enabling them to detect system vulnerabilities and monitor health — without relying on complex tools or dedicated security teams.
+### Product Vision
 
+Make vulnerability management simpler and more
+actionable for businesses with limited IT security
+resources.
 
-##  Problem Statement
+### Problem
 
-    Small-to-medium businesses often lack the budget or expertise for enterprise-grade security solutions, leaving them vulnerable to cyberattacks, data breaches, and compliance issues. Existing solutions may be too complex to manage or too expensive to implement, creating a significant security gap.
+SMBs often struggle with vulnerability visibility,
+risk prioritisation and remediation tracking.
 
-##  User Personas
+SecureScan aims to bring these activities into
+one simplified experience.
 
-    * **IT Manager:** Needs automated vulnerability scanning and reporting to minimize manual effort and ensure continuous monitoring.
-    * **Non-technical Founder:** Requires a clear, high-level overview of system security and health, with actionable alerts that do not demand technical expertise.
-    * **System Administrator:** Prefers a fast, efficient command-line interface tool for quick security checks and system diagnostics, with the ability to integrate into existing scripting.
+### Target Users
 
-##  Solution Vision
+- IT Managers
+- System Administrators
+- Business Owners
+- Managed Service Providers
 
-    SecureScan provides SMBs with a lightweight scanner that delivers essential security and system health insights. Key features include vulnerability detection, system health checks (CPU, memory, disk), real-time alerts, and easy setup, enabling proactive threat management, improved system stability, and reduced risk of security incidents.
+### Core Features
 
-##  Product Strategy
+- Asset Registration
+- Vulnerability Scanning
+- Risk Scoring
+- Security Dashboard
+- Vulnerability Details
+- Remediation Tracking
+- Scan History
+- Reports and Alerts
 
-    The product strategy targets SMBs needing simple, affordable security solutions. Differentiation is achieved through low overhead, fast deployment, and clear, actionable outputs.
+### Product Workflow
 
-##  Minimum Viable Product (MVP) Scope
+Detect → Assess → Prioritise → Remediate → Monitor
 
-    The MVP scope includes:
+### Product Management Deliverables
 
-    * Command-line interface-based scanner
-    * System health monitoring (CPU, memory, disk)
-    * Scheduled scans
-    * Alerts via email and Slack
+1. Problem Statement
+2. User Personas
+3. Solution Vision
+4. Product Strategy
+5. MVP Scope
+6. User Stories and Acceptance Criteria
+7. Product Metrics
+8. Wireframes and User Flows
+9. Product Roadmap
+10. Go-To-Market Strategy
+11. Product Retrospective
 
-    "Lightweight" refers to minimal resource usage and a small installation size.
+### Tools
 
-    Cloud or dashboard features are excluded from the MVP.
+- Figma – Wireframes and UI workflows
+- Jira – Backlog and prioritisation
+- Confluence – Product documentation
+- GitHub – Case study documentation
 
-##  User Stories
+### Project Status
 
-    * As an IT Manager, I want to schedule automatic scans so that I can continuously monitor systems for vulnerabilities without manual intervention.
-    * As a Non-technical Founder, I want to receive alerts for critical vulnerabilities so that I can take immediate action to protect my business.
-    * As a System Administrator, I want to view quick summaries of system health from the command-line interface so that I can quickly diagnose potential issues.
+Concept-stage product management case study.
 
-##  Success Metrics
+The proposed features, metrics and workflows
+are illustrative and have not been presented
+as a deployed commercial security platform.
 
-    Success will be measured by:
+### Product Principle
 
-    * **Setup:** 90% of users completing the initial setup in under 10 minutes.
-    * **Detection Accuracy:** Achieving a vulnerability detection accuracy rate of 95% or higher, measured against a known vulnerability database.
-    * **Adoption:** Acquiring 500 or more active users within the first 6 months of launch.
-    * **User Satisfaction:** Achieving an average user satisfaction rating of 4.5 or higher (out of 5) based on user surveys collected 3 months post-launch.
-
-##  Wireframes
-
-    Wireframes include:
-
-    
-##  Go-To-Market Plan
-
-    The go-to-market plan involves:
-
-    * Beta testing with 10 SMBs (recruited from online SMB communities and cybersecurity forums)
-    * Product Hunt launch
-    * Blog outreach and partnerships (targeting small business blogs and cybersecurity news sites)
-    * A free tier and a paid plan for advanced features
-
-##  Retrospective
-
-    Key retrospective points:
-
-    * Clear value for SMBs
-    * Recommendation: Simplify the initial configuration process by reducing the number of required command-line arguments.
+Help businesses understand what needs attention
+and what action they should take next.

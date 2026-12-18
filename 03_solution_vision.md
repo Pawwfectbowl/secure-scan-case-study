@@ -1,3 +1,4 @@
 ## Solution Vision
 
-SecureScan empowers SMBs to detect system vulnerabilities through an easy-to-use desktop interface. It offers three core scan modes: Quick Scan, Full Scan, and Scheduled Scan for ongoing protection.
+SecureScan is a lightweight vulnerability management platform designed for SMBs. It enables IT teams to discover system
+vulnerabilities, assess security risks, prioritise remediation and monitor resolution through a centralised dashboard.

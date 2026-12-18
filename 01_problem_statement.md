@@ -1,3 +1,5 @@
 ##  Problem Statement
 
-Small-to-medium businesses often lack access to affordable, easy-to-use tools for identifying system vulnerabilities, leaving them at risk. SecureScan fills this gap with a lightweight, user-friendly solution tailored to their needs.
+Small and medium-sized businesses often lack dedicated cybersecurity teams and struggle to identify, understand and prioritise
+vulnerabilities across their IT infrastructure. Existing security information can be technical and difficult to act upon, making
+it challenging to determine which issues require immediate attention and track remediation progress.
